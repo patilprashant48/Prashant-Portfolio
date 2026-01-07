@@ -118,52 +118,52 @@ const Contact = () => {
 
       <div className="section-container relative z-10">
         {/* Section Header */}
-        <div className="text-center mb-16">
-          <p className="contact-animate text-primary font-medium text-sm uppercase tracking-wider mb-2">
+        <div className="text-center mb-10 sm:mb-12 md:mb-16 px-4">
+          <p className="contact-animate text-primary font-medium text-xs sm:text-sm uppercase tracking-wider mb-2">
             Get In Touch
           </p>
-          <h2 className="contact-animate text-3xl md:text-5xl font-display font-bold mb-4">
+          <h2 className="contact-animate text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-3 sm:mb-4 leading-tight">
             Let's <span className="gradient-text">Work Together</span>
           </h2>
-          <div className="contact-animate w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full mb-6" />
-          <p className="contact-animate text-light/60 max-w-2xl mx-auto">
+          <div className="contact-animate w-16 sm:w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full mb-4 sm:mb-6" />
+          <p className="contact-animate text-light/60 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed px-2">
             Have a project in mind or want to collaborate? I'd love to hear from you. 
             Let's create something amazing together.
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8 md:gap-10 lg:gap-12 max-w-5xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 md:gap-10 lg:gap-12 max-w-5xl mx-auto">
           {/* Contact Info */}
-          <div className="space-y-8">
-            <div className="contact-animate">
-              <h3 className="text-2xl font-display font-semibold text-white mb-4">
+          <div className="space-y-5 sm:space-y-6 md:space-y-8">
+            <div className="contact-animate px-2 sm:px-0">
+              <h3 className="text-xl sm:text-2xl font-display font-semibold text-white mb-3 sm:mb-4">
                 Let's Connect
               </h3>
-              <p className="text-light/60 leading-relaxed">
+              <p className="text-light/60 leading-relaxed text-sm sm:text-base">
                 I'm always open to discussing new projects, creative ideas, or opportunities 
                 to be part of your vision. Feel free to reach out through any of the channels below.
               </p>
             </div>
 
             {/* Contact Links */}
-            <div className="space-y-4">
+            <div className="space-y-3 sm:space-y-4">
               {contactLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
                   target={link.href.startsWith('http') ? '_blank' : undefined}
                   rel={link.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="contact-animate glass-card p-4 flex items-center gap-4 group hover:bg-white/10 transition-all duration-300"
+                  className="contact-animate glass-card p-3 sm:p-4 flex items-center gap-3 sm:gap-4 group hover:bg-white/10 transition-all duration-300 active:scale-95"
                 >
-                  <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${link.color} flex items-center justify-center text-white group-hover:scale-110 transition-transform duration-300`}>
+                  <div className={`w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br ${link.color} flex items-center justify-center text-white group-hover:scale-110 transition-transform duration-300 flex-shrink-0`}>
                     {link.icon}
                   </div>
-                  <div>
-                    <p className="text-light/50 text-sm">{link.name}</p>
-                    <p className="text-white font-medium">{link.value}</p>
+                  <div className="flex-1 min-w-0">
+                    <p className="text-light/50 text-xs sm:text-sm">{link.name}</p>
+                    <p className="text-white font-medium text-sm sm:text-base truncate">{link.value}</p>
                   </div>
                   <svg 
-                    className="w-5 h-5 text-light/30 ml-auto group-hover:text-white group-hover:translate-x-1 transition-all duration-300" 
+                    className="w-4 h-4 sm:w-5 sm:h-5 text-light/30 group-hover:text-white group-hover:translate-x-1 transition-all duration-300 flex-shrink-0" 
                     fill="none" 
                     stroke="currentColor" 
                     viewBox="0 0 24 24"
@@ -175,18 +175,18 @@ const Contact = () => {
             </div>
 
             {/* Location */}
-            <div className="contact-animate glass-card p-6">
-              <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white flex-shrink-0">
-                  <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="contact-animate glass-card p-4 sm:p-5 md:p-6">
+              <div className="flex items-start gap-3 sm:gap-4">
+                <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white flex-shrink-0">
+                  <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
                 </div>
-                <div>
-                  <p className="text-light/50 text-sm">Location</p>
-                  <p className="text-white font-medium">Mumbai, India</p>
-                  <p className="text-light/50 text-sm mt-1">Available for remote work worldwide</p>
+                <div className="flex-1 min-w-0">
+                  <p className="text-light/50 text-xs sm:text-sm">Location</p>
+                  <p className="text-white font-medium text-sm sm:text-base">Mumbai, India</p>
+                  <p className="text-light/50 text-xs sm:text-sm mt-1">Available for remote work worldwide</p>
                 </div>
               </div>
             </div>
@@ -197,14 +197,14 @@ const Contact = () => {
             <form 
               ref={formRef}
               onSubmit={handleSubmit}
-              className="glass-card p-6 md:p-8 space-y-6"
+              className="glass-card p-4 sm:p-6 md:p-8 space-y-4 sm:space-y-5 md:space-y-6"
             >
-              <h3 className="text-xl font-display font-semibold text-white mb-2">
+              <h3 className="text-lg sm:text-xl font-display font-semibold text-white mb-1 sm:mb-2">
                 Send a Message
               </h3>
 
               <div>
-                <label htmlFor="name" className="block text-light/70 text-sm mb-2">
+                <label htmlFor="name" className="block text-light/70 text-xs sm:text-sm mb-1.5 sm:mb-2">
                   Your Name
                 </label>
                 <input
@@ -214,13 +214,13 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300"
+                  className="w-full px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300"
                   placeholder="John Doe"
                 />
               </div>
 
               <div>
-                <label htmlFor="email" className="block text-light/70 text-sm mb-2">
+                <label htmlFor="email" className="block text-light/70 text-xs sm:text-sm mb-1.5 sm:mb-2">
                   Your Email
                 </label>
                 <input
@@ -230,13 +230,13 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300"
+                  className="w-full px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300"
                   placeholder="john@example.com"
                 />
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-light/70 text-sm mb-2">
+                <label htmlFor="message" className="block text-light/70 text-xs sm:text-sm mb-1.5 sm:mb-2">
                   Your Message
                 </label>
                 <textarea
@@ -246,7 +246,7 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   rows={5}
-                  className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300 resize-none"
+                  className="w-full px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base bg-white/5 border border-white/10 rounded-xl text-white placeholder-light/30 focus:outline-none focus:border-primary/50 focus:ring-2 focus:ring-primary/20 transition-all duration-300 resize-none"
                   placeholder="Tell me about your project..."
                 />
               </div>
@@ -254,7 +254,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+                className="w-full btn-primary disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 min-h-[44px] active:scale-95"
               >
                 {isSubmitting ? (
                   <>

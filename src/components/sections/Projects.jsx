@@ -59,7 +59,7 @@ const ProjectCard = ({ project, index }) => {
       onMouseLeave={handleMouseLeave}
     >
       {/* Project Image */}
-      <div className="relative h-48 overflow-hidden">
+      <div className="relative h-40 sm:h-48 overflow-hidden">
         {/* Dynamic gradient background */}
         <div className={`absolute inset-0 bg-gradient-to-br ${visual.gradient} opacity-80`} />
         <div className="absolute inset-0 bg-gradient-to-t from-darker/80 to-transparent" />
@@ -106,26 +106,26 @@ const ProjectCard = ({ project, index }) => {
       </div>
 
       {/* Project Info */}
-      <div className="p-6">
-        <h3 className="text-xl font-display font-semibold text-white mb-2">
+      <div className="p-4 sm:p-5 md:p-6">
+        <h3 className="text-lg sm:text-xl font-display font-semibold text-white mb-2">
           {project.title}
         </h3>
-        <p className="text-light/60 text-sm mb-4 line-clamp-2">
+        <p className="text-light/60 text-xs sm:text-sm mb-3 sm:mb-4 line-clamp-2">
           {project.description}
         </p>
 
         {/* Tech Stack */}
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-1.5 sm:gap-2">
           {project.techStack.slice(0, 4).map((tech) => (
             <span 
               key={tech}
-              className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-light/70"
+              className="px-2 sm:px-3 py-0.5 sm:py-1 bg-white/5 border border-white/10 rounded-full text-[10px] sm:text-xs text-light/70"
             >
               {tech}
             </span>
           ))}
           {project.techStack.length > 4 && (
-            <span className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-xs text-light/50">
+            <span className="px-2 sm:px-3 py-0.5 sm:py-1 bg-white/5 border border-white/10 rounded-full text-[10px] sm:text-xs text-light/50">
               +{project.techStack.length - 4}
             </span>
           )}
@@ -210,7 +210,7 @@ const Projects = () => {
         </div>
 
         {/* Projects Grid */}
-        <div className="projects-grid grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div className="projects-grid grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8">
           {displayedProjects.map((project, index) => (
             <ProjectCard 
               key={project.id} 
@@ -222,7 +222,7 @@ const Projects = () => {
 
         {/* Show More Button */}
         {projects.length > 4 && (
-          <div className="text-center mt-12">
+          <div className="text-center mt-8 sm:mt-10 md:mt-12 px-4">
             <button
               onClick={() => setShowAll(!showAll)}
               className="btn-secondary"

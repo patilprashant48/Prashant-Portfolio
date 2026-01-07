@@ -24,20 +24,20 @@ const Footer = () => {
 
   return (
     <footer className="bg-dark border-t border-white/10">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 py-12">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-8 sm:py-10 md:py-12">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4 sm:gap-6">
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
-            <a href="#home" className="text-xl font-display font-bold gradient-text">
+            <a href="#home" className="text-lg sm:text-xl font-display font-bold gradient-text">
               PRASHANT PATIL
             </a>
-            <p className="text-light/50 text-sm mt-2">
+            <p className="text-light/50 text-xs sm:text-sm mt-1 sm:mt-2">
               © {currentYear} All rights reserved.
             </p>
           </div>
 
           {/* Quick Links */}
-          <div className="flex flex-wrap justify-center gap-6">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-6">
             <a href="#about" className="text-light/60 hover:text-white transition-colors text-sm">
               About
             </a>

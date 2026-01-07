@@ -64,10 +64,10 @@ const About = () => {
           <div className="about-animate w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full" />
         </div>
 
-        <div ref={contentRef} className="grid lg:grid-cols-2 gap-12 items-center">
+        <div ref={contentRef} className="grid lg:grid-cols-2 gap-8 md:gap-10 lg:gap-12 items-center">
           {/* Image/Visual */}
-          <div className="about-animate relative">
-            <div className="relative aspect-square max-w-md mx-auto">
+          <div className="about-animate relative order-1 lg:order-none">
+            <div className="relative aspect-square max-w-[280px] sm:max-w-sm md:max-w-md mx-auto">
               {/* Decorative frame */}
               <div className="absolute inset-4 border-2 border-primary/30 rounded-2xl" />
               
@@ -95,31 +95,31 @@ const About = () => {
           </div>
 
           {/* Content */}
-          <div className="space-y-6">
-            <h3 className="about-animate text-2xl md:text-3xl font-display font-semibold text-white">
+          <div className="space-y-4 sm:space-y-5 md:space-y-6 px-2 sm:px-0">
+            <h3 className="about-animate text-xl sm:text-2xl md:text-3xl font-display font-semibold text-white leading-tight">
               Passionate Developer & Creative Problem Solver
             </h3>
             
-            <p className="about-animate text-light/70 leading-relaxed">
+            <p className="about-animate text-light/70 leading-relaxed text-sm sm:text-base">
               I'm a web developer with a passion for creating digital experiences that are not only 
               visually stunning but also highly functional and user-friendly. My journey in web 
               development started 3 years ago, and since then, I've been on a constant path of 
               learning and growth.
             </p>
             
-            <p className="about-animate text-light/70 leading-relaxed">
+            <p className="about-animate text-light/70 leading-relaxed text-sm sm:text-base">
               I believe that great websites are built at the intersection of creativity and 
               technology. Whether it's crafting pixel-perfect interfaces, implementing smooth 
               animations, or building robust backend systems, I approach every project with 
               dedication and attention to detail.
             </p>
             
-            <p className="about-animate text-light/70 leading-relaxed">
+            <p className="about-animate text-light/70 leading-relaxed text-sm sm:text-base">
               When I'm not coding, you'll find me exploring new technologies, contributing to 
               open-source projects, or sharing my knowledge through technical writing and mentoring.
             </p>
 
-            <div className="about-animate flex flex-wrap gap-4 pt-4">
+            <div className="about-animate flex flex-wrap gap-3 sm:gap-4 pt-2 sm:pt-4">
               <a href="#contact" className="btn-primary">
                 Let's Talk
               </a>
@@ -128,17 +128,17 @@ const About = () => {
         </div>
 
         {/* Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-16 border-t border-white/10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mt-12 sm:mt-14 md:mt-16 pt-12 sm:pt-14 md:pt-16 border-t border-white/10">
           {stats.map((stat, index) => (
             <div 
               key={stat.label}
               className="about-animate text-center"
               style={{ transitionDelay: `${index * 0.1}s` }}
             >
-              <p className="text-3xl md:text-4xl font-display font-bold gradient-text mb-2">
+              <p className="text-2xl sm:text-3xl md:text-4xl font-display font-bold gradient-text mb-1 sm:mb-2">
                 {stat.number}
               </p>
-              <p className="text-light/60 text-sm">{stat.label}</p>
+              <p className="text-light/60 text-xs sm:text-sm">{stat.label}</p>
             </div>
           ))}
         </div>

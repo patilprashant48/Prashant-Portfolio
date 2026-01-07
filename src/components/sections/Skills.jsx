@@ -130,12 +130,12 @@ const Skills = () => {
         </div>
 
         {/* Category Tabs */}
-        <div className="skills-header flex flex-wrap justify-center gap-4 mb-12">
+        <div className="skills-header flex flex-wrap justify-center gap-2 sm:gap-3 md:gap-4 mb-8 sm:mb-10 md:mb-12 px-2">
           {categories.map((category) => (
             <button
               key={category.id}
               onClick={() => setActiveCategory(category.id)}
-              className={`px-6 py-3 rounded-full font-medium transition-all duration-300 flex items-center gap-2 ${
+              className={`px-4 sm:px-5 md:px-6 py-2 sm:py-2.5 md:py-3 rounded-full font-medium transition-all duration-300 flex items-center gap-1.5 sm:gap-2 text-sm sm:text-base ${
                 activeCategory === category.id
                   ? 'bg-gradient-to-r from-primary to-secondary text-white shadow-lg shadow-primary/25'
                   : 'glass-card text-light/70 hover:text-white hover:bg-white/10'
@@ -148,7 +148,7 @@ const Skills = () => {
         </div>
 
         {/* Skills Grid */}
-        <div className="skills-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <div className="skills-grid grid grid-cols-1 xs:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
           {skills[activeCategory].map((skill, index) => (
             <SkillCard 
               key={skill.name} 

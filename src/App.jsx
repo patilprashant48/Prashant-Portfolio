@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { Analytics } from '@vercel/analytics/react';
 
 // Components
 import Navbar from './components/common/Navbar';
@@ -47,6 +48,7 @@ function App() {
         </main>
 
         <Footer />
+        <Analytics />
       </div>
     </div>
   );
